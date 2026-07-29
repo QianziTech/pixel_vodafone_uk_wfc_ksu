@@ -1,0 +1,6 @@
+id=vodafone_uk_wfc
+name=Vodafone UK Wi-Fi Calling Fix
+version=1.0.0
+versionCode=100
+author=Codex
+description=Pixel/Shannon QNS: allow Vodafone UK Wi-Fi Calling while roaming without replacing carrier files. Use Action to toggle Fix/Stock.
